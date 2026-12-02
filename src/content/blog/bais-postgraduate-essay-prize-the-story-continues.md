@@ -23,4 +23,8 @@ The winner of the 2026 Postgraduate Essay Prize is Sophie Anne O’Grady from Ki
 
 The highly commended essay for 2026 is by David Proud, from the Institute of Irish Studies, University of Liverpool, titled 'A Hegelian Guided Tour Through James Joyce’s Finnegans Wake: “Well, to the figends of Annanmeses with the wholeabuelish business!”’
 
-Also commended are essays by Greg Cotton, University of the Highlands and Islands, ‘From Michael Flatley to Paul Mescal: Irish Masculinity, Irish Dancing and the Ancient Irish Warrior’; and Ellen O’Leary, St Edmund Hall, Oxford, ‘Hostile Hospitality: Power and Provision in Claire Keegan's Short Fiction’. See less
+Also commended are essays by Greg Cotton, University of the Highlands and Islands, ‘From Michael Flatley to Paul Mescal: Irish Masculinity, Irish Dancing and the Ancient Irish Warrior’; and Ellen O’Leary, St Edmund Hall, Oxford, ‘Hostile Hospitality: Power and Provision in Claire Keegan's Short Fiction’. 
+
+I popped in to see King Charles afterwards and he was telling me how much he likes Hegel because of his support for constitutional monarchy.
+
+I explained that Hegel's vision of constitutional monarchy is far removed from the UK version with its parasitic Royal Family and host of hangers on.![](/uploads/yish%204.webp)

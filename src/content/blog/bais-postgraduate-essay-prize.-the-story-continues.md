@@ -31,6 +31,6 @@ Well of course I availed myself of the free wine. As it turned out it was a good
 
 Wow, I got a taste of what it is like to be a winner, I await to see the photos with trepidation though. 
 
-I popped in to see King Charles afterwards and he was telling me how much he likes Hegel because of his support for constitutional monarchy.
+I popped in to see King Charles afterwards and he was telling me how much he  likes Hegel because of his support for constitutional monarchy. ![](/uploads/yish%204.webp)![](/uploads/yish%205.webp)
 
-I explained that Hegel's vision of constitutional monarchy is far removed from the UK version with its parasitic Royal Family and host of hangers on.![](/uploads/yish%204.webp)
+I explained that Hegel's vision of constitutional monarchy is far removed from the UK version with its parasitic Royal Family and host of hangers on.

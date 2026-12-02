@@ -34,3 +34,7 @@ Wow, I got a taste of what it is like to be a winner, I await to see the photos 
 I popped in to see King Charles afterwards and he was telling me how much he  likes Hegel because of his support for constitutional monarchy. ![](/uploads/yish%204.webp)![](/uploads/yish%205.webp)
 
 I explained that Hegel's vision of constitutional monarchy is far removed from the UK version with its parasitic Royal Family and host of hangers on.
+
+The Hegel Academy goes to London:
+
+[https://www.youtube.com/watch?v=d6ciRZ51vdY&t=106s](https://www.youtube.com/watch?v=d6ciRZ51vdY&t=106s&fbclid=IwZXh0bgNhZW0CMTAAcGRvZgVicmlkETA2aUVUNEJjZXJ2blJKdmVHc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH6APb71uKFBN72Tq3wAzePS3QcObuy4f69_awoOfXJ_jRnZPdUygAiTIY38k_aem_0cI-QtyR0_WSW7Em4NX7Fg)

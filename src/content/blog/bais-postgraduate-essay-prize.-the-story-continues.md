@@ -33,4 +33,4 @@ Wow, I got a taste of what it is like to be a winner, I await to see the photos 
 
 I popped in to see King Charles afterwards and he was telling me how much he likes Hegel because of his support for constitutional monarchy.
 
-I explained that Hegel's vision of constitutional monarchy is far removed from the UK version with its parasitic Royal Family and host of hangers on.
+I explained that Hegel's vision of constitutional monarchy is far removed from the UK version with its parasitic Royal Family and host of hangers on.![](/uploads/yish%204.webp)

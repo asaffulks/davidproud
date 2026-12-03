@@ -13,4 +13,4 @@ I will give the link below.
 
 I did say I was dreading the photo but it is not too bad I suppose.
 
-The photo is from the Irish Embassy Facebook page.
+![](/uploads/cbd6d4b3-c033-4167-a6a0-8a71d75eb969.webp)

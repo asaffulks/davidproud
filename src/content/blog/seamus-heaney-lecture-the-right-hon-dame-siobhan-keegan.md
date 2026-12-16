@@ -2,7 +2,7 @@
 title: 'Seamus Heaney Lecture: The Right Hon Dame Siobhan Keegan'
 date: 2026-11-19
 excerpt: ''
-image: ''
+image: /uploads/910881631_5546061385618119_6737500564095758097_n.webp
 comments: true
 draft: false
 ---
